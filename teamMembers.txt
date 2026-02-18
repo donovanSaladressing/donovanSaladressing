@@ -1,0 +1,5 @@
+# Team Members
+
+- Donovan - Bad Guy - Compsci
+- George - Good Guy - Compsci
+- Madison - Good Gal - Data Science
